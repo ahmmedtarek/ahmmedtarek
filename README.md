@@ -16,7 +16,7 @@ I enjoy building cloud-native applications, automating infrastructure, and imple
 - AWS Load Balancer Controller and HTTPS.
 - Prometheus and Grafana monitoring.
 
-**Technologies:** AWS, Terraform, Kubernetes, Docker, Argo CD, GitHub Actions, Helm.
+**Technologies:** AWS, Terraform, Kubernetes, Docker, Argo CD, GitHub Actions, Helm, Ansible, Jenkins.
 
 ### 2. More Projects
 Explore my repositories for additional engineering and automation projects.
