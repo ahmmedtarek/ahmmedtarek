@@ -1,16 +1,42 @@
-## Hi there 👋
+# Hi, I'm Ahmed Tarek 👋
 
-<!--
-**ahmmedtarek/ahmmedtarek** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Junior DevOps Engineer | AWS Cloud | Kubernetes | Infrastructure Automation
 
-Here are some ideas to get you started:
+I'm a Mechatronics Engineer passionate about Cloud Computing, DevOps, and Infrastructure Automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building cloud-native applications, automating infrastructure, and implementing reliable CI/CD and GitOps workflows.
+
+## 🚀 Featured Projects
+
+### 1. End-to-End GitOps Platform on AWS EKS
+- AWS EKS and Terraform infrastructure.
+- Docker containerization and Amazon ECR.
+- GitHub Actions CI/CD.
+- Argo CD GitOps deployments.
+- AWS Load Balancer Controller and HTTPS.
+- Prometheus and Grafana monitoring.
+
+**Technologies:** AWS, Terraform, Kubernetes, Docker, Argo CD, GitHub Actions, Helm.
+
+### 2. More Projects
+Explore my repositories for additional engineering and automation projects.
+
+## 🛠️ Technical Skills
+
+- **Cloud:** AWS (EKS, EC2, S3, IAM, ECR, VPC, RDS)
+- **Infrastructure as Code:** Terraform
+- **Containers:** Docker, Kubernetes
+- **CI/CD:** GitHub Actions
+- **GitOps:** Argo CD
+- **Monitoring:** Prometheus, Grafana
+- **Scripting:** Bash, Python
+- **Operating Systems:** Linux
+
+## 🎓 Certifications
+
+- AWS Certified Cloud Practitioner (CLF-C02)
+
+## 📫 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/ahmed-tarek-5658a827b/
+- Email: ahmmedtarek70@gmail.com
